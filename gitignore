@@ -1,0 +1,13 @@
+# SQLite database (recreated on every run)
+*.db
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+
+# PyCharm settings
+.idea/
